@@ -1,0 +1,65 @@
+<rpc-reply xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:demo-2">
+  <data>
+    <interfaces xmlns="http://cisco.com/ns/yang/Cisco-IOS-XE-interfaces-oper">
+      <interface>
+        <name>GigabitEthernet1</name>
+        <interface-type>iana-iftype-ethernet-csmacd</interface-type>
+        <admin-status>if-state-up</admin-status>
+        <oper-status>if-oper-state-ready</oper-status>
+        <description>MANAGEMENT INTERFACE - DON'T TOUCH ME</description>
+        <speed>1000000000</speed>
+        <ipv4>10.10.20.48</ipv4>
+        <statistics>
+          <in-octets>918273645</in-octets>
+          <in-errors>0</in-errors>
+          <out-errors>0</out-errors>
+          <rx-kbps>42</rx-kbps>
+          <tx-kbps>17</tx-kbps>
+        </statistics>
+      </interface>
+      <interface>
+        <name>GigabitEthernet2</name>
+        <interface-type>iana-iftype-ethernet-csmacd</interface-type>
+        <admin-status>if-state-up</admin-status>
+        <oper-status>if-oper-state-no-pass</oper-status>
+        <description>Uplink to branch</description>
+        <speed>1000000000</speed>
+        <ipv4>192.168.10.1</ipv4>
+        <statistics>
+          <in-errors>87</in-errors>
+          <out-errors>31</out-errors>
+          <rx-kbps>0</rx-kbps>
+          <tx-kbps>0</tx-kbps>
+        </statistics>
+      </interface>
+      <interface>
+        <name>GigabitEthernet3</name>
+        <interface-type>iana-iftype-ethernet-csmacd</interface-type>
+        <admin-status>if-state-down</admin-status>
+        <oper-status>if-oper-state-no-pass</oper-status>
+        <speed>1000000000</speed>
+        <ipv4>0.0.0.0</ipv4>
+        <statistics>
+          <in-errors>0</in-errors>
+          <out-errors>0</out-errors>
+          <rx-kbps>0</rx-kbps>
+          <tx-kbps>0</tx-kbps>
+        </statistics>
+      </interface>
+      <interface>
+        <name>Loopback0</name>
+        <interface-type>iana-iftype-sw-loopback</interface-type>
+        <admin-status>if-state-up</admin-status>
+        <oper-status>if-oper-state-ready</oper-status>
+        <speed>8000000000</speed>
+        <ipv4>10.0.0.1</ipv4>
+        <statistics>
+          <in-errors>0</in-errors>
+          <out-errors>0</out-errors>
+          <rx-kbps>0</rx-kbps>
+          <tx-kbps>0</tx-kbps>
+        </statistics>
+      </interface>
+    </interfaces>
+  </data>
+</rpc-reply>

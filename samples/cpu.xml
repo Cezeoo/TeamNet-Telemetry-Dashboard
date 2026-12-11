@@ -1,0 +1,11 @@
+<rpc-reply xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:demo-3">
+  <data>
+    <cpu-usage xmlns="http://cisco.com/ns/yang/Cisco-IOS-XE-process-cpu-oper">
+      <cpu-utilization>
+        <five-seconds>12</five-seconds>
+        <one-minute>9</one-minute>
+        <five-minutes>7</five-minutes>
+      </cpu-utilization>
+    </cpu-usage>
+  </data>
+</rpc-reply>

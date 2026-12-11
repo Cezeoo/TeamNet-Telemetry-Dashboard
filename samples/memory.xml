@@ -1,0 +1,18 @@
+<rpc-reply xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="urn:uuid:demo-4">
+  <data>
+    <memory-statistics xmlns="http://cisco.com/ns/yang/Cisco-IOS-XE-memory-oper">
+      <memory-statistic>
+        <name>Processor</name>
+        <total-memory>2028536824</total-memory>
+        <used-memory>467213480</used-memory>
+        <free-memory>1561323344</free-memory>
+      </memory-statistic>
+      <memory-statistic>
+        <name>lsmpi_io</name>
+        <total-memory>4194312</total-memory>
+        <used-memory>4193488</used-memory>
+        <free-memory>824</free-memory>
+      </memory-statistic>
+    </memory-statistics>
+  </data>
+</rpc-reply>
