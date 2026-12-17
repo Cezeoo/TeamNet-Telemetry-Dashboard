@@ -1,0 +1,6 @@
+{
+  "cpu_five_min_pct": 80,
+  "memory_used_pct": 85,
+  "interface_errors": 100,
+  "memory_pools": ["Processor"]
+}
