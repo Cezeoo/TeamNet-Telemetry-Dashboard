@@ -114,3 +114,5 @@ thresholds.json          alert limits
 - History of readings and a trend graph (web dashboard)
 - Webex bot commands (e.g. "status" in the room returns the dashboard)
 - GitHub webhook trigger for Jenkins (needs a public URL, e.g. a tunnel)
+
+Demo recorded 17 Dec 2026.
