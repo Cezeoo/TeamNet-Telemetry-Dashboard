@@ -13,7 +13,7 @@ RAW = netconf_client.load_samples()
 
 def test_hostname():
     """TC-01: hostname is read from the running config reply."""
-    assert parser.parse_hostname(RAW["hostname"]) == "Wrong-Name"
+    assert parser.parse_hostname(RAW["hostname"]) == "Cat8kv-Sandbox"
 
 
 def test_interfaces_count_and_fields():
